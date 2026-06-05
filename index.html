@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Traffic Navigation System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🚗 Smart Traffic Navigation System</h1>
+
+    <div class="form-box">
+        <label>Start Location</label>
+        <select id="start">
+    <option>Mumbai</option>
+    <option>Nagpur</option>
+    <option>Jaipur</option>
+    <option>Lucknow</option>
+    <option>Bhopal</option>
+    <option>Patna</option>
+    <option>Ranchi</option>
+    <option>Raipur</option>
+    <option>Chandigarh</option>
+    <option>Bhubaneswar</option>
+    <option>Hyderabad</option>
+    <option>Bengaluru</option>
+    <option>Chennai</option>
+    <option>Thiruvananthapuram</option>
+    <option>Kolkata</option>
+    <option>Guwahati</option>
+</select>
+        
+
+        <label>Destination</label>
+        <select id="end">
+    <option>Mumbai</option>
+    <option>Nagpur</option>
+    <option>Jaipur</option>
+    <option>Lucknow</option>
+    <option>Bhopal</option>
+    <option>Patna</option>
+    <option>Ranchi</option>
+    <option>Raipur</option>
+    <option>Chandigarh</option>
+    <option>Bhubaneswar</option>
+    <option>Hyderabad</option>
+    <option>Bengaluru</option>
+    <option>Chennai</option>
+    <option>Thiruvananthapuram</option>
+    <option>Kolkata</option>
+    <option>Guwahati</option>
+</select>
+        
+
+        <button onclick="findRoute()">Find Best Route</button>
+    </div>
+<div id="routeResult">
+    <h2>Route Details</h2>
+    <p id="route"></p>
+    <p id="cost"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
